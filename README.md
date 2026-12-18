@@ -69,10 +69,10 @@
 
 | 指标 | 数值 |
 | :-- | :-- |
-| 最近一次检测 | 2026-12-17 20:11 |
-| 官网状态 | 在线（146ms） |
+| 最近一次检测 | 2026-12-18 20:13 |
+| 官网状态 | 在线（155ms） |
 | 30 天可用率 | 100%（已测 24 天） |
-| 连续正常 | 78 天 |
+| 连续正常 | 79 天 |
 
 可用率只按官网可达计算。逐日色条与完整历史见 [https://tizizhinan.blog/status/](https://tizizhinan.blog/status/)，机器可读数据见 [monitor.json](https://tizizhinan.blog/data/monitor.json)（CC BY 4.0）。
 
